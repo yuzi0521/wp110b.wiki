@@ -59,4 +59,4 @@ void main()
 # 六、超連結 
 | 方法 | 顯示結果 |
 | --- | --- |
-|[顯示的文字](網址)|[README](https://github.com/yuzi0521/wp110b/wiki/README)|
+|```[顯示的文字](網址)```|[README](https://github.com/yuzi0521/wp110b/wiki/README)|
