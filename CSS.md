@@ -1,7 +1,7 @@
 # 基礎語法  
 ### 元素 {屬性:屬性值}
   + 範例:
-    + ```CSS
+     ```CSS
       p {
           color: red;
           text-align: center;
