@@ -9,4 +9,5 @@
       ```
 |項目|方法|備註|
 |---|---|---|
-|html內部CSS|在```<style></style>```內定義樣式|
+|內部CSS|在```<style></style>```內定義樣式|
+|內聯 CSS|標籤內使用style|範例：```<h1 style="color:blue;text-align:center;">This is a heading</h1>```|
