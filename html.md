@@ -9,3 +9,4 @@
 |段落|```<p></p>```|
 |鏈接|```<a href="網址">This is a Link</a>```|"This is a Link"這段文字產生鏈接|
 |圖像|```<img src="圖檔" alt="顯示失敗時的文字" width="100" height="140">```|若單寫"width"則圖片比例會依width自動設定height|
+|註釋|```<!--  -->```|
