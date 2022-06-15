@@ -8,8 +8,6 @@
 # function  
   範例:  
       ```js  
-      var n,i,b=1;
-
       function a(n){
 
          for(i=1;i<=n;i++){
