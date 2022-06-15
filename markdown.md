@@ -64,4 +64,4 @@ void main()
 # 七、圖片  
 | 方法 | 範例 |
 | --- | --- |
-|```![顯示失敗時出現的文字](圖片網址)```|![顏文字](../blob/master/picture/%E9%A1%8F%E6%96%87%E5%AD%97.jpg)|
+|```![顯示失敗時出現的文字](圖片網址)```|![顏文字](https://github.com/yuzi0521/wp110b/blob/master/picture/%E9%A1%8F%E6%96%87%E5%AD%97.jpg)|
