@@ -12,7 +12,8 @@
 
       function a(n)  
       {  
-         for(i=1;i<=n;i++){  
+         for(i=1;i<=n;i++)
+         {  
               b*=i;  
          }  
          return b;  
