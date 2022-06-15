@@ -6,7 +6,7 @@
   ```<script></script>``` 
  
 # function  
-  範例:
+  範例:  
       ```js
       var n,i,b=1;
 
