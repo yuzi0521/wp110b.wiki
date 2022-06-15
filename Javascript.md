@@ -7,7 +7,7 @@
  
 # function  
   範例:  
-      ```js
+      ```js  
       var n,i,b=1;
 
       function a(n){
