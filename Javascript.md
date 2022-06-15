@@ -7,9 +7,9 @@
  
 # function  
   範例:  
-      ```js  
-      function a(n){
-
+      ```Javascript
+      function a(n)
+      {
          for(i=1;i<=n;i++){
               b*=i;
          }
